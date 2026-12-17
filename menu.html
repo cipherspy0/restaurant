@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PV Restaurant - Menu</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .menu-card {
+            transition: transform 0.2s ease;
+        }
+
+        .menu-card:hover {
+            transform: scale(1.03);
+        }
+
+        .price {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #dbcea9;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+    </style>
+</head>
+  <body class="index">
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="img/Logo-PV-light.png"
+                 alt="Logo"
+                 width="40">
+        </a>
+
+        <!-- Hamburger Button -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Collapsible Menu -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="menu.html">Menu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="events.html">Black Tie Events</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservation</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+    <!-- MENU SECTION -->
+    <section class="container py-5">
+
+        <div class="page-title">
+            <h1>Entrées</h1>
+            <p class="text-muted">
+                Signature dishes prepared by our chefs
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- ITEM 1 -->
+            <div class="col-md-6 col-lg-4">
+              
+                <div class="card menu-card h-100">
+                    <img src="img/spaghetti-carbonara.jpg"
+                        class="card-img-top"
+                        alt="Buttery Pasta">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Spaghetti alla Carbonara
+                        </h2>
+
+                        <p class="card-text">
+                            Egg, pecornio, guanciale, and black pepper. A classic Italian pasta dish.
+                        </p>
+
+                        <p class="price mb-0">
+                            $49.99
+                        </p>
+                            <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/photo-1632778149955-e80f8ceca2e8.avif"
+                        class="card-img-top"
+                        alt="Ribeye Steak">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Pollo alla Parmigiana
+                        </h2>
+
+                        <p class="card-text">
+                            Breaded chicken breast topped with marinara sauce and melted cheese.
+                        </p>
+
+                        <p class="price mb-0">
+                            $74.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/chicken-roll-stuffed-with-meat-served-with-greens.jpg"
+                        class="card-img-top"
+                        alt="Salmon">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Saltimbocca alla Romana
+                        </h2>
+
+                        <p class="card-text">
+                            Veal with prosciutto and sage, cooked in a white wine sauce. A traditional Roman dish.
+                        </p>
+
+                        <p class="price mb-0">
+                            $74.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/traditional-italian-dish-ossobuco-all-milanese-made-with-cut_92134-4733.jpg.avif"
+                        class="card-img-top"
+                        alt="Chicken Alfredo">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Osso Buco
+                        </h2>
+
+                        <p class="card-text">
+                            Slow-braised veal shanks served with a rich tomato and vegetable sauce. A Milanese specialty.
+                        </p>
+
+                        <p class="price mb-0">
+                            $79.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/two-baked-seabass-baking-dish-with-spices-black-table-top-view_2829-20042.jpg.avif"
+                        class="card-img-top"
+                        alt="Lobster">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Branzino al Limone
+                        </h2>
+
+                        <p class="card-text">
+                            Whole roasted sea bass with lemon and herbs. A light and flavorful dish.
+                        </p>
+
+                        <p class="price mb-0">
+                            $94.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/high-angle-food-croquettes-arrangement.jpg"
+                        class="card-img-top"
+                        alt="Chocolate Cake">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Arancini Siciliani
+                        </h2>
+
+                        <p class="card-text">
+                            Fried risotto balls stuffed with cheese and meat. A Sicilian favorite.
+                        </p>
+
+                        <p class="price mb-0">
+                            $64.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+        <section class="container py-5">
+
+        <div class="page-title">
+            <h1>Drinks and Beverages</h1>
+            <p class="text-muted">
+                Drinks and beverages to complement your meal.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- ITEM 1 -->
+            <div class="col-md-6 col-lg-4">
+              
+                <div class="card menu-card h-100">
+                    <img src="img/whitney-wright-TgQkxQc-t_U-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Buttery Pasta">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Negroni Classico
+                        </h2>
+
+                        <p class="card-text">
+                            Gin, Campari, and sweet vermouth. A classic Italian cocktail.
+                        </p>
+
+                        <p class="price mb-0">
+                            $24.99
+                        </p>
+                            <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/mikey-frost-KtW6vGCBuXI-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Ribeye Steak">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Neigroni Sbagliato
+                        </h2>
+
+                        <p class="card-text">
+                            Prosecco, Campari, and sweet vermouth. A sparkling twist on the classic Negroni.
+                        </p>
+
+                        <p class="price mb-0">
+                            $24.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/no-revisions-gA81ZTsql68-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Salmon">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Boulevardier Italiano
+                        </h2>
+
+                        <p class="card-text">
+                            A modern take on the classic Boulevardier, featuring a blend of gin, Campari, and sweet vermouth.
+                        </p>
+
+                        <p class="price mb-0">
+                            $24.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/tai-s-captures-2EBTwzczg2A-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Chicken Alfredo">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Americano
+                        </h2>
+
+                        <p class="card-text">
+                            Campari, sweet vermouth, and soda water. A refreshing and light cocktail.
+                        </p>
+
+                        <p class="price mb-0">
+                            $24.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/svitlana-vexxZA_JNso-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Lobster">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Sicilian Blood Orange Spritz
+                        </h2>
+
+                        <p class="card-text">
+                            A refreshing spritz made with Sicilian blood orange liqueur, prosecco, and soda water.
+                        </p>
+
+                        <p class="price mb-0">
+                            $24.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/igor-stepanov-rNKKUsIJNd4-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Chocolate Cake">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Aperol Spritz
+                        </h2>
+
+                        <p class="card-text">
+                            A classic Italian aperitif made with Aperol, prosecco, and soda water. Perfect for a sunny afternoon.
+                        </p>
+
+                        <p class="price mb-0">
+                            $24.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+        <section class="container py-5">
+
+        <div class="page-title">
+            <h1>Dessert</h1>
+            <p class="text-muted">
+                Luxurioius desserts to end your meal.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- ITEM 1 -->
+            <div class="col-md-6 col-lg-4">
+              
+                <div class="card menu-card h-100">
+                    <img src="img/tiramisu-cake-with-cacao-powder-top-served-with-tea.jpg"
+                        class="card-img-top"
+                        alt="Buttery Pasta">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Tiramisu
+                        </h2>
+
+                        <p class="card-text">
+                            Espresso-soaked ladyfingers layered with mascarpone cream and dusted with cocoa powder. A classic Italian dessert.
+                        </p>
+
+                        <p class="price mb-0">
+                            $14.99
+                        </p>
+                            <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/panna-cotta-with-mixed-berries-black-plate.jpg"
+                        class="card-img-top"
+                        alt="Ribeye Steak">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Panna Cotta
+                        </h2>
+
+                        <p class="card-text">
+                            Creamy vanilla-flavored custard topped with a mixed berry compote. A light and elegant dessert.
+                        </p>
+
+                        <p class="price mb-0">
+                            $14.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card menu-card h-100">
+                    <img src="img/brelyn-bashrum-x5pCKv-J9hs-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Salmon">
+
+                    <div class="card-body">
+                        <h2 class="card-title">
+                            Cannoli Siciliani
+                        </h2>
+
+                        <p class="card-text">
+                            Crispy pastry shells filled with sweet ricotta cream and chocolate chips. A Sicilian classic.
+                        </p>
+
+                        <p class="price mb-0">
+                            $14.99
+                        </p>
+                        <a href="item.html" class="stretched-link"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 4 -->
+            
+
+        </div>
+    </section>
+    <footer class="bg-brand-brown text-center py-4 mt-auto">
+    <div class="container">
+      <div class="footer-logo-text">Pane a Vino</div>
+      <div class="footer-subtext mb-2">ITALIAN KITCHEN</div>
+      <p class="mb-0 small text" style="font-size: 0.75rem;">
+        Pane a Vino 2026©<br>
+        146 Oliver Street Boston, MA
+      </p>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
